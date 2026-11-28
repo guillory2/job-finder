@@ -7705,3 +7705,10 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://www.myjobmag.co.ke/job/technical-project-manager-lead-ict-projects-baran-telecom-networks-kenya-limited
 - **Submit CVs – Latest Recruitment** at Britam (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/submit-cvs-latest-recruitment-britam-3/
+
+## 2026-11-28 14:49 UTC — 2 new job(s)
+
+- **Trainers/Lecturers-Business & ICT** at Meru Institute of Business Studies - MIBS College (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/trainers-lecturers-business-and-ict-meru-institute-of-business-studies-mibs-college
+- **Manager, Digital IT Audit** at Safaricom Kenya (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/manager-digital-audit-safaricom-kenya/

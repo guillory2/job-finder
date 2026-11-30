@@ -7712,3 +7712,14 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://www.myjobmag.co.ke/job/trainers-lecturers-business-and-ict-meru-institute-of-business-studies-mibs-college
 - **Manager, Digital IT Audit** at Safaricom Kenya (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/manager-digital-audit-safaricom-kenya/
+
+## 2026-11-30 17:52 UTC — 4 new job(s)
+
+- **ICT Officer Interns - 6 Posts** at Kenya Electricity Generating Company PLC, KenGen (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/ict-officer-interns-6-posts-kenya-electricity-generating-company-kengen
+- **Senior ICT Officer** at CDL Human Resource (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/senior-ict-officer-sheer-logistics
+- **ICT/Maths Teacher** at Emerald International School (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/ict-maths-teacher-emerald-international-school
+- **Submit CVs – Fresh Vacancies** at Acorn Hospital Mombasa (17 Positions) (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/submit-cvs-fresh-vacancies-acorn-hospital-mombasa-17-positions/

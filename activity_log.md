@@ -7723,3 +7723,18 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://www.myjobmag.co.ke/job/ict-maths-teacher-emerald-international-school
 - **Submit CVs – Fresh Vacancies** at Acorn Hospital Mombasa (17 Positions) (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/submit-cvs-fresh-vacancies-acorn-hospital-mombasa-17-positions/
+
+## 2026-12-01 08:11 UTC — 6 new job(s)
+
+- **AI & Automation Engineer** at BURN (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/ai-and-automation-engineer-burn
+- **Cloud Engineer- 3 Positions** at Onfon Mobile (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/cloud-engineer-3-positions-onfon-mobile
+- **ICT Officer II** at National Lottery Board (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/ict-officer-ii-national-lottery-board
+- **Senior ICT Officer** at National Lottery Board (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/senior-ict-officer-national-lottery-board
+- **Senior ICT Officer** at Nairobi Centre for International Arbitration (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/senior-ict-officer-nairobi-centre-for-international-arbitration-1
+- **Senior ICT Officer** at CDL Human Resource (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/senior-ict-officer-cdl-human-resource/

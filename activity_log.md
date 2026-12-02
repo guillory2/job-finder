@@ -7738,3 +7738,8 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://www.myjobmag.co.ke/job/senior-ict-officer-nairobi-centre-for-international-arbitration-1
 - **Senior ICT Officer** at CDL Human Resource (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/senior-ict-officer-cdl-human-resource/
+
+## 2026-12-02 07:28 UTC — 1 new job(s)
+
+- **Submit CVs – Latest Recruitment** at Victory Farms (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/submit-cvs-latest-recruitment-victory-farms/

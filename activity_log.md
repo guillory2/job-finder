@@ -7743,3 +7743,14 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
 
 - **Submit CVs – Latest Recruitment** at Victory Farms (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/submit-cvs-latest-recruitment-victory-farms/
+
+## 2026-12-03 09:40 UTC — 4 new job(s)
+
+- **Evaluation Specialists, Methodologists and Data Analysts** at SoCha (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/evaluation-specialists-methodologists-and-data-analysts-socha
+- **Full Stack Software Developer** at Farsight Africa Group (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/full-stack-software-developer-farsight-africa-group
+- **Software Engineering Team Lead** at Naivas (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/software-engineering-team-lead-naivas
+- **ICT Risk Officer** at Co-operative Bank of Kenya (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/ict-risk-officer-co-operative-bank-of-kenya-4

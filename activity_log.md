@@ -7761,3 +7761,22 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://jobwebkenya.com/jobs/head-sales-infratech-government-enterprise-amini-2/
 - **Software Engineering Team Lead** at Naivas (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/software-engineering-team-lead-naivas/
+
+## 2026-12-04 16:36 UTC — 8 new job(s)
+
+- **Data Analyst Grade 11: Office of the Registrar (Academic)** at Kenyatta University (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/data-analyst-grade-11-office-of-the-registrar-academic-kenyatta-university
+- **Lecturer-Software Engineering  /Computer Science** at Gretsa University (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/lecturer-software-engineering-computer-science-gretsa-university-1
+- **Attachment - ICT & IT** at Eldoret Water and Sanitation Company Limited (ELDOWAS) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/attachment-ict-and-it-eldoret-water-and-sanitation-company-limited-eldowas
+- **Lead Enterprise Architect** at Open Society Foundations (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/lead-enterprise-architect-open-society-foundations/
+- **Picture Editor** at BBC World Service (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/picture-editor-bbc-world-service/
+- **Sales Delivery Manager** at Victory Farms (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/sales-delivery-manager-victory-farms/
+- **Fleet Team Lead** at Victory Farms (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/fleet-team-lead-victory-farms/
+- **Logistics Team Lead** at Victory Farms (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/logistics-team-lead-victory-farms/

@@ -7754,3 +7754,10 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://www.myjobmag.co.ke/job/software-engineering-team-lead-naivas
 - **ICT Risk Officer** at Co-operative Bank of Kenya (Kenya) [MyJobMag]  
   https://www.myjobmag.co.ke/job/ict-risk-officer-co-operative-bank-of-kenya-4
+
+## 2026-12-04 07:05 UTC — 2 new job(s)
+
+- **Head of Sales, Infratech – Government and Enterprise** at Amini (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/head-sales-infratech-government-enterprise-amini-2/
+- **Software Engineering Team Lead** at Naivas (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/software-engineering-team-lead-naivas/

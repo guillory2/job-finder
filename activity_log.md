@@ -7780,3 +7780,34 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://jobwebkenya.com/jobs/fleet-team-lead-victory-farms/
 - **Logistics Team Lead** at Victory Farms (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/logistics-team-lead-victory-farms/
+
+## 2026-12-07 10:49 UTC — 14 new job(s)
+
+- **Data Engineering Lead Analyst- Cigna Healthcare** at Cigna (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/data-engineering-lead-analyst-cigna-healthcare-cigna
+- **Call for CVs: Monitoring, Evaluation & Learning (MEL) Expert** at Adroit Associates (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/call-for-cvs-monitoring-evaluation-and-learning-mel-expert-adroit-associates
+- **Enterprise Development Officer: Digital-Learning** at Equity Bank Kenya (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/enterprise-development-officer-digital-learning-equity-bank-kenya
+- **Program Coordinator- Enterprise & Financial Digital Learning** at Equity Bank Kenya (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/program-coordinator-enterprise-and-financial-digital-learning-equity-bank-kenya
+- **Business Intelligence (BI) Developer** at Madison Group Limited (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/business-intelligence-bi-developer-madison-group-limited
+- **Market Developer** at Mini Group (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/market-developer-mini-group-2
+- **IOT Engineer (Hardware & Software)** at Reeds Africa Consult (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/iot-engineer-hardware-and-software-reeds-africa-consult
+- **Process Engineer** at Port Synergy Limited (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/process-engineer-port-synergy-limited
+- **Maintenance Engineer** at Port Synergy Limited (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/maintenance-engineer-port-synergy-limited
+- **Engineering & Maintenance Manager** at Port Synergy Limited (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/engineering-and-maintenance-manager-port-synergy-limited
+- **Medical Engineering Technologist III - 2 Posts** at Nakuru County Government (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/medical-engineering-technologist-iii-2-posts-nakuru-county-government
+- **Assistant Water Engineer II (Water and Sewerage)** at Nakuru County Government (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/assistant-water-engineer-ii-water-and-sewerage-nakuru-county-government
+- **Civil Engineering Technician** at The Kiambu National Polytechnic (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/civil-engineering-technician-the-kiambu-national-polytechnic
+- **Information Technology Audit Manager** at AutoXpress Ltd (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/information-technology-audit-manager-autoxpress-ltd/

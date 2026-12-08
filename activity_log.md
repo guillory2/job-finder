@@ -7811,3 +7811,20 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://www.myjobmag.co.ke/job/civil-engineering-technician-the-kiambu-national-polytechnic
 - **Information Technology Audit Manager** at AutoXpress Ltd (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/information-technology-audit-manager-autoxpress-ltd/
+
+## 2026-12-08 12:39 UTC — 7 new job(s)
+
+- **Sustainability Data Analyst** at Bata (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/sustainability-data-analyst-bata
+- **Principal Software Developer** at Britam (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/principal-software-developer-britam-1
+- **Assembly Engineer** at CFAO Mobility Kenya (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/assembly-engineer-cfao-mobility-kenya-1
+- **Welding Engineer** at CFAO Mobility Kenya (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/welding-engineer-cfao-mobility-kenya-1
+- **Lecturers- Electrical and Electronics Engineering** at Meru University of Science and Technology (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/lecturers-electrical-and-electronics-engineering-meru-university-of-science-and-technology
+- **Senior Lecturer-Mechatronics Engineering** at Meru University of Science and Technology (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/senior-lecturer-mechatronics-engineering-meru-university-of-science-and-technology
+- **DevOps Manager** at Apeiro Kenya (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/devops-manager-apeiro

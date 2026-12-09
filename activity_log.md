@@ -7828,3 +7828,14 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://www.myjobmag.co.ke/job/senior-lecturer-mechatronics-engineering-meru-university-of-science-and-technology
 - **DevOps Manager** at Apeiro Kenya (Kenya) [MyJobMag]  
   https://www.myjobmag.co.ke/job/devops-manager-apeiro
+
+## 2026-12-09 14:06 UTC — 4 new job(s)
+
+- **Application Developer** at Solvo Global (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/application-developer-solvo-global-1
+- **InfoSec Engineer ( 4 months Fixed Term Contract)** at Tezza Business Solutions Ltd (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/infosec-engineer-4-months-fixed-term-contract-tezza-business-solutions-ltd
+- **Systems Engineer- Cybersecurity (L2)** at NTT Ltd (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/systems-engineer-cybersecurity-l2-ntt-ltd
+- **Mechanical Engineer** at Octavia Carbon (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/mechanical-engineer-octavia-carbon

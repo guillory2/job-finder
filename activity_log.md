@@ -7839,3 +7839,10 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://www.myjobmag.co.ke/job/systems-engineer-cybersecurity-l2-ntt-ltd
 - **Mechanical Engineer** at Octavia Carbon (Kenya) [MyJobMag]  
   https://www.myjobmag.co.ke/job/mechanical-engineer-octavia-carbon
+
+## 2026-12-10 04:53 UTC — 2 new job(s)
+
+- **Graduate Trainee Program – Electrical & Mechanical Engineering** at Twyford Tile (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/graduate-trainee-program-electrical-and-mechanical-engineering-twyford-tile
+- **Principal Engineer, Strategy and Architecture, Digital Platforms Enterprise Business** at Safaricom Kenya (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/principal-engineer-strategy-and-architecture-digital-platforms-enterprise-business-safaricom-kenya

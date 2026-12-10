@@ -7846,3 +7846,34 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://www.myjobmag.co.ke/job/graduate-trainee-program-electrical-and-mechanical-engineering-twyford-tile
 - **Principal Engineer, Strategy and Architecture, Digital Platforms Enterprise Business** at Safaricom Kenya (Kenya) [MyJobMag]  
   https://www.myjobmag.co.ke/job/principal-engineer-strategy-and-architecture-digital-platforms-enterprise-business-safaricom-kenya
+
+## 2026-12-10 21:42 UTC — 14 new job(s)
+
+- **Data Scientist Intern** at Britam (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/data-scientist-intern-britam-1
+- **Learning Support Unit (LSU) Teacher- Junior** at Jaffery Academy Mombasa (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/learning-support-unit-lsu-teacher-junior-jaffery-academy-mombasa
+- **Director of Monitoring, Evaluation, Research and Learning, VisionFund International** at World Vision Kenya (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/director-of-monitoring-evaluation-research-and-learning-visionfund-international-world-vision-kenya
+- **Frontend Developer Intern** at Britam (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/frontend-developer-intern-britam
+- **Area Trade Developer, Across Kenya** at Sun King (Formerly Greenlight Planet) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/area-trade-developer-across-kenya-greenlight-planet-1
+- **Backend Developer Intern** at Britam (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/backend-developer-intern-britam
+- **Network Engineer** at Peoplelink Consultants Ltd (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/network-engineer-peoplelink-consultants-ltd-1
+- **Cybersecurity Engineer** at Peoplelink Consultants Ltd (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/cybersecurity-engineer-peoplelink-consultants-ltd
+- **Team Leader- Civil Engineering - Level 5&6** at Shamberere Technical Training Institute (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/team-leader-civil-engineering-level-5-and-6-shamberere-training
+- **Examiner-Civil Engineering - Level 5&6** at Shamberere Technical Training Institute (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/examiner-civil-engineering-level-5-and-6-shamberere-training
+- **ICT Teacher (Maternity Cover)** at Jaffery Academy Mombasa (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/ict-teacher-maternity-cover-jaffery-academy-mombasa
+- **Associate Specialist, ICT Security Services** at Strathmore University (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/associate-specialist-ict-security-services-strathmore-university
+- **Specialist, ICT Security Services** at Strathmore University (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/specialist-ict-security-services-strathmore-university
+- **ICT Technician Intern  (2 Posts)** at Kisii National Polytechnic (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/ict-technician-intern-2-posts-kisii-national-polytechnic

@@ -7877,3 +7877,34 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://www.myjobmag.co.ke/job/specialist-ict-security-services-strathmore-university
 - **ICT Technician Intern  (2 Posts)** at Kisii National Polytechnic (Kenya) [MyJobMag]  
   https://www.myjobmag.co.ke/job/ict-technician-intern-2-posts-kisii-national-polytechnic
+
+## 2026-12-11 11:19 UTC — 14 new job(s)
+
+- **Field Operations Engineer – Fibre (Centra Rift)** at HCS Affiliates Group (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/field-operations-engineer-fibre-centra-rift-hcs-affiliates-group
+- **Trainer in Engineering Mathematics -4 Posts** at Thika Technical Training Institute (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/trainer-in-engineering-mathematics-4-posts-thika-technical-training-institute
+- **Trainer Chemical Engineering** at Thika Technical Training Institute (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/trainer-chemical-engineering-thika-technical-training-institute
+- **Trainer Civil Engineering -5 Posts- Degree** at Thika Technical Training Institute (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/trainer-civil-engineering-5-posts-degree-thika-technical-training-institute
+- **Trainer in Building Technology Engineering -2 Posts- Degree** at Thika Technical Training Institute (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/trainer-in-building-technology-engineering-2-posts-degree-thika-technical-training-institute
+- **Trainer in Agricultural Engineering (Degree) - 3 Posts** at Thika Technical Training Institute (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/trainer-in-agricultural-engineering-degree-3-posts-thika-technical-training-institute
+- **Graduate Assistant - Electrical and Electronic Engineering** at Zetech University (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/graduate-assistant-electrical-and-electronic-engineering-zetech-university
+- **Tutorial Fellow - Mechanical Engineering (ZBTI)** at Zetech University (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/tutorial-fellow-mechanical-engineering-zbti-zetech-university-1
+- **Project Engineer – Capex Projects (Manufacturing)** at CBRE Excellerate (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/project-engineer-capex-projects-manufacturing-cbre-excellerate-1
+- **Civil Engineering Trainers - 2 Posts** at Michuki Technical Training Institute (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/civil-engineering-trainers-2-posts-michuki-technical-training-institute
+- **Senior ICT, MIS & Cyber Security Officer** at CDL Human Resource (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/senior-ict-mis-and-cyber-security-officer-cdl-human-resouce
+- **Submit CVs – New Recruitment** at Britam (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/submit-cvs-new-recruitment-britam-5/
+- **Associate Specialist, ICT Security Services** at Strathmore University (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/associate-specialist-ict-security-services-strathmore-university/
+- **Specialist, ICT Security Services** at Strathmore University (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/specialist-ict-security-services-strathmore-university/

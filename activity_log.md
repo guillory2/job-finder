@@ -7908,3 +7908,18 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://jobwebkenya.com/jobs/associate-specialist-ict-security-services-strathmore-university/
 - **Specialist, ICT Security Services** at Strathmore University (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/specialist-ict-security-services-strathmore-university/
+
+## 2026-12-12 21:21 UTC — 6 new job(s)
+
+- **Knowledge Management, Learning and Capacity Development Specialist** at CORUS International (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/knowledge-management-learning-and-capacity-development-specialist-corus-international-2
+- **Lead Software Developer / Gateway Solution Architect** at CORUS International (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/lead-software-developer-gateway-solution-architect-corus-international-2
+- **Data Engineer / API, Dashboard and Interoperability Specialist** at CORUS International (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/data-engineer-api-dashboard-and-interoperability-specialist-corus-international-2
+- **Cybersecurity and Cloud Infrastructure Specialist** at CORUS International (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/cybersecurity-and-cloud-infrastructure-specialist-corus-international-2
+- **Senior ICT, MIS & Cyber Security Officer** at CDL Human Resource (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/senior-ict-mis-cyber-security-officer-cdl-human-resource/
+- **Security Guard** at Victory Farms (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/security-guard-victory-farms/

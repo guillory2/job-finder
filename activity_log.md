@@ -7923,3 +7923,32 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://jobwebkenya.com/jobs/senior-ict-mis-cyber-security-officer-cdl-human-resource/
 - **Security Guard** at Victory Farms (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/security-guard-victory-farms/
+
+## 2026-12-14 16:40 UTC — 13 new job(s)
+
+- **Digital Learning Officer** at Ol Pejeta Conservancy (OPC) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/digital-learning-officer-the-ol-pejeta-conservancy-opc-1
+- **Learning and Development Intern** at One Acre Fund (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/learning-and-development-intern-one-acre-fund
+- **HVAC Project Sales Engineer-Mombasa** at Hotpoint Appliances Ltd (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/hvac-project-sales-engineer-mombasa-hotpoint-appliances-ltd
+- **HVAC Project Sales Engineer** at Hotpoint Appliances Ltd (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/hvac-project-sales-engineer-hotpoint-appliances-ltd-1
+- **Assistant Project Manager – Civil Engineering** at Sidian Bank (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/assistant-project-manager-civil-engineering-sidian-bank
+- **Systems Engineer (Channel) - Kenya** at Fortinet (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/systems-engineer-channel-kenya-fortinet
+- **Broadcast Engineer** at Mediamax Network Limited (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/broadcast-engineer-uplands-premium-dairies
+- **Trainers - Civil Engineering** at Musakasa Technical Training Institute (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/trainers-civil-engineering-musakasa-technical-training-institute
+- **Sound Engineer & Studio Technical Operator** at Royal Media Group (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/sound-engineer-and-studio-technical-operator-royal-media-group
+- **ICT Officer** at Dynamic Talent Recruiters (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/ict-officer-dynamic-talent-recruiters
+- **ICT Business Partner (Upstream Oil & Gas Waste Management) – Kenya** at WTS Energy (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/ict-business-partner-upstream-oil-and-gas-waste-management-kenya-wts-energy
+- **Submit CVs – New Recruitment** at CORUS International (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/submit-cvs-new-recruitment-corus-international/
+- **Group Director, Digital Business** at I&M Bank (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/group-director-digital-business-im-bank/

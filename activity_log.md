@@ -7952,3 +7952,52 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://jobwebkenya.com/jobs/submit-cvs-new-recruitment-corus-international/
 - **Group Director, Digital Business** at I&M Bank (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/group-director-digital-business-im-bank/
+
+## 2026-12-15 13:38 UTC — 23 new job(s)
+
+- **Data Scientist I** at Innovations for Poverty Action (IPA) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/data-scientist-i-innovations-for-poverty-action-ipa-1
+- **Data Analyst** at Nexus Staffing Solutions (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/data-analyst-nexus-staffing-solutions
+- **Retail Account Developer - Dagoretti North** at Treasure Communication Limited (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/retail-account-developer-dagoretti-north-treasure-communication-limited
+- **Retail Account Developer - Dagoretti South** at Treasure Communication Limited (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/retail-account-developer-dagoretti-south-treasure-communication-limited
+- **Retail Account Developer - Embakasi Central** at Treasure Communication Limited (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/retail-account-developer-embakasi-central-treasure-communication-limited
+- **Retail Account Developer - Embakasi East** at Treasure Communication Limited (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/retail-account-developer-embakasi-east-treasure-communication-limited
+- **Retail Account Developer - Embakasi North** at Treasure Communication Limited (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/retail-account-developer-embakasi-north-treasure-communication-limited
+- **Retail Account Developer - Embakasi South** at Treasure Communication Limited (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/retail-account-developer-embakasi-south-treasure-communication-limited
+- **Retail Account Developer - Embakasi West** at Treasure Communication Limited (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/retail-account-developer-embakasi-west-treasure-communication-limited
+- **Retail Account Developer - Kamukunji** at Treasure Communication Limited (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/retail-account-developer-kamukunji-treasure-communication-limited
+- **Retail Account Developer - Kasarani** at Treasure Communication Limited (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/retail-account-developer-kasarani-treasure-communication-limited
+- **Retail Account Developer - Kibra** at Treasure Communication Limited (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/retail-account-developer-kibra-treasure-communication-limited
+- **Graduate Trainee- Technical Presales Engineer** at Talent Grid Africa (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/graduate-trainee-technical-presales-engineer-talent-grid-africa
+- **Mechanical Engineer-Production** at a Reputable Company (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/mechanical-engineer-production-1
+- **Technician - Electrical Engineering** at Tseikuru National Polytechnic (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/technician-electrical-engineering-tseikuru-national-polytechnic
+- **Systems Engineer (Commercial) - Kenya** at Fortinet (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/systems-engineer-commercial-kenya-fortinet
+- **Attachee - ICT - 10 Posts** at National Housing Corporation (NHC) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/attachee-ict-national-housing-corporation-nhc
+- **ICT Officer** at Office of the Registrar of Political Parties (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/ict-officer-office-of-the-registrar-of-political-parties
+- **Senor ICT Officers-Information Systems Development (1 Post), Data Base Administrator (1 Post), Infrastructure & Shared Services (1 Post)** at Kenya National Examinations Council (KNEC) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/senor-ict-officers-information-systems-development-1-post-data-base-administrator-1-post-infrastructure-and-shared-services-1-post-kenya-national-examinations-council-knec
+- **ICT Officer II-Information Systems Development (3 Posts), Infrastructure & Shared Services (3 Posts) Information System Security (1 Posts)** at Kenya National Examinations Council (KNEC) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/ict-officer-ii-information-systems-development-3-posts-infrastructure-and-shared-services-3-posts-information-system-security-1-posts-kenya-national-examinations-council-knec
+- **Assistant Director ICT, Management Information Systems** at Kenya National Examinations Council (KNEC) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/assistant-director-ict-management-information-systems-kenya-national-examinations-council-knec
+- **ICT Officer** at Dynamic Talent Recruiters (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/ict-officer-dynamic-talent-recruiters/
+- **Visual Merchandiser** at Victoria Court (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/visual-merchandiser-victoria-court/

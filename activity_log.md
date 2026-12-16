@@ -8006,3 +8006,38 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
 
 - **Submit CVs – Latest Recruitment** at Office of the Registrar of Political Parties (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/submit-cvs-latest-recruitment-office-registrar-political-parties/
+
+## 2026-12-16 18:35 UTC — 16 new job(s)
+
+- **Software Developer & Interoperability Specialist** at Palladium International (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/software-developer-and-interoperability-specialist-palladium-international
+- **Software Developer & Integration Specialist** at Palladium International (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/software-developer-and-integration-specialist-palladium-international
+- **Content Developers** at Kenya Institute of Supplies Examination Board (KISEB) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/content-developers-kenya-institute-of-supplies-examination-board-kiseb
+- **Snowflake/DBT Engineer** at Plan International (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/snowflake-dbt-engineer-plan-international
+- **Quality Assurance (QA) & DevOps Engineer** at Palladium International (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/quality-assurance-qa-and-devops-engineer-palladium-international
+- **IVD Service Engineer** at Microbiology E A Ltd (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/ivd-service-engineer-microbiology-e-a-ltd
+- **Accountant** at Besca Engineering Co. Ltd (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/accountant-besca-engineering-co-ltd
+- **Electrical Engineering Power Trainer** at Wote Technical Training Institute (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/electrical-engineering-power-trainer-wote-technical-training-institute
+- **Automotive Engineering Trainer** at Wote Technical Training Institute (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/automotive-engineering-trainer-wote-technical-training-institute
+- **ISP Technician** at Fireside Engineering Group (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/isp-technician-fireside-engineering-group-2
+- **NOC Dispatch- Intern** at Fireside Engineering Group (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/noc-dispatch-intern-fireside-engineering-group
+- **Stores & Warehouse- Intern** at Fireside Engineering Group (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/stores-and-warehouse-intern-fireside-engineering-group
+- **Rigging Technician** at Fireside Engineering Group (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/rigging-technician-fireside-engineering-group
+- **Internship- Information, Communication & Technology (ICT)** at Office of the Director of Public Prosecutions (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/internship-information-communication-and-technology-ict-office-of-the-director-of-public-prosecutions
+- **ICT Trainers - 8 Posts** at Wote Technical Training Institute (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/ict-trainers-8-posts-wote-technical-training-institute
+- **Graduate Trainee- Technical Presales Engineer** at Talent Grid Africa (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/graduate-trainee-technical-presales-engineer-talent-grid-africa/

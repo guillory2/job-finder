@@ -8001,3 +8001,8 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://jobwebkenya.com/jobs/ict-officer-dynamic-talent-recruiters/
 - **Visual Merchandiser** at Victoria Court (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/visual-merchandiser-victoria-court/
+
+## 2026-12-16 06:54 UTC — 1 new job(s)
+
+- **Submit CVs – Latest Recruitment** at Office of the Registrar of Political Parties (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/submit-cvs-latest-recruitment-office-registrar-political-parties/

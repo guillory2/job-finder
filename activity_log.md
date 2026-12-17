@@ -8041,3 +8041,22 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://www.myjobmag.co.ke/job/ict-trainers-8-posts-wote-technical-training-institute
 - **Graduate Trainee- Technical Presales Engineer** at Talent Grid Africa (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/graduate-trainee-technical-presales-engineer-talent-grid-africa/
+
+## 2026-12-17 07:59 UTC — 8 new job(s)
+
+- **Civil Engineering Trainer** at The Michuki National Polytechnic (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/civil-engineering-trainer-the-michuki-national-polytechnic
+- **Biomedical Engineering Technologist** at Marie Stopes (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/biomedical-engineering-technologist-marie-stopes
+- **Lead Security Engineer** at M-KOPA Solar (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/lead-security-engineer-m-kopa-solar
+- **Software Developer & Integration Specialist** at Palladium International (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/software-developer-integration-specialist-palladium-international/
+- **Software Developer & Interoperability Specialist** at Palladium International (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/software-developer-interoperability-specialist-palladium-international/
+- **Snowflake/DBT Engineer** at Plan International (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/snowflake-dbt-engineer-plan-international/
+- **Quality Assurance (QA) & DevOps Engineer** at Palladium International (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/quality-assurance-qa-devops-engineer-palladium-international/
+- **Cyber Security Analyst** at Britam (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/cyber-security-analyst-britam-2/

@@ -8087,3 +8087,10 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://www.myjobmag.co.ke/job/senior-technology-engineer-burn-1
 - **Head of ICT, Computing, DT, and Art** at Durham International Schools (Kenya) [MyJobMag]  
   https://www.myjobmag.co.ke/job/head-of-ict-computing-dt-and-art-durham-international-schools
+
+## 2026-12-17 20:14 UTC — 2 new job(s)
+
+- **Lead Security Engineer** at M-KOPA Solar (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/lead-security-engineer-m-kopa-solar/
+- **Change Management Analyst** at NCBA Group (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/change-management-analyst-ncba-group/

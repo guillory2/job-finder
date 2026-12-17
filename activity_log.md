@@ -8060,3 +8060,30 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://jobwebkenya.com/jobs/quality-assurance-qa-devops-engineer-palladium-international/
 - **Cyber Security Analyst** at Britam (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/cyber-security-analyst-britam-2/
+
+## 2026-12-17 14:49 UTC — 12 new job(s)
+
+- **Head of Enrichment & Co-Curricular Learning Summary** at Durham International Schools (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/head-of-enrichment-and-co-curricular-learning-summary-durham-international-schools
+- **Lead Software Engineer– Digital Health & Surveillance Systems** at Palladium International (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/lead-software-engineer-digital-health-and-surveillance-systems-palladium-international
+- **Engineer II - Electrical - 2 Posts** at Public Service Commission Kenya (PSCK) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/engineer-ii-electrical-2-posts-public-service-commission-kenya-psck
+- **Engineering II- Mechanical** at Public Service Commission Kenya (PSCK) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/engineering-ii-mechanical-public-service-commission-kenya-psck
+- **Engineer[2] Water - 27 Posts** at Public Service Commission Kenya (PSCK) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/engineer-2-water-27-posts-public-service-commission-kenya-psck
+- **Engineering Technician–Water & Sewerages - 6 Posts** at Public Service Commission Kenya (PSCK) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/engineering-technician-water-and-sewerages-6-posts-public-service-commission-kenya-psck
+- **Site Engineer** at Goldmount Construction (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/site-engineer-goldmount-construction
+- **Electrical Engineer II (Electrical Services) - 2 Posts** at Narok County Public Service Board (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/electrical-engineer-ii-electrical-services-2-posts-narok-county-public-service-board
+- **Engineer II (Water and Sanitation) - 3 Posts** at Narok County Public Service Board (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/engineer-ii-water-and-sanitation-3-posts-narok-county-public-service-board
+- **Platform / DevSecops Engineer (Asst. Senior Manager)** at Diamond Trust Bank (DTB) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/platform-devsecops-engineer-asst-senior-manager-diamond-trust-bank-dtb
+- **Senior Technology Engineer** at BURN (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/senior-technology-engineer-burn-1
+- **Head of ICT, Computing, DT, and Art** at Durham International Schools (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/head-of-ict-computing-dt-and-art-durham-international-schools

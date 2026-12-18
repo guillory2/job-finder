@@ -8101,3 +8101,18 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://www.myjobmag.co.ke/job/trainer-agriculture-engineering-bungoma-national-polytechnic
 - **ICT Department - Intern** at Nakuru Training Institute (NTI) (Kenya) [MyJobMag]  
   https://www.myjobmag.co.ke/job/ict-department-intern-nakuru-training-institute-nti
+
+## 2026-12-18 14:34 UTC — 6 new job(s)
+
+- **Associate Engineer - Factory Innovation MEA – Mars Snacking Nairobi, Kenya** at Mars (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/associate-engineer-factory-innovation-mea-mars-snacking-nairobi-kenya-mars
+- **Professor - Transportation Engineering** at Embu University College (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/professor-transportation-engineering-embu-university-college
+- **Associate Professor - Transportation Engineering** at Embu University College (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/associate-professor-transportation-engineering-embu-university-college
+- **Senior Lecturer - Transportation Engineering** at Embu University College (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/senior-lecturer-transportation-engineering-embu-university-college
+- **Lecturer - Transportation Engineering** at Embu University College (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/lecturer-transportation-engineering-embu-university-college
+- **Assistant ICT Officer (Instructional Designer)** at Embu University College (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/assistant-ict-officer-instructional-designer-embu-university-college

@@ -8116,3 +8116,8 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://www.myjobmag.co.ke/job/lecturer-transportation-engineering-embu-university-college
 - **Assistant ICT Officer (Instructional Designer)** at Embu University College (Kenya) [MyJobMag]  
   https://www.myjobmag.co.ke/job/assistant-ict-officer-instructional-designer-embu-university-college
+
+## 2026-12-18 20:18 UTC — 1 new job(s)
+
+- **Associate Engineer – Factory Innovation MEA – Mars Snacking Nairobi, Kenya** at Mars (Kenya) [JobWebKenya]  
+  https://jobwebkenya.com/jobs/associate-engineer-factory-innovation-mea-mars-snacking-nairobi-kenya-mars/

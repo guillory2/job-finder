@@ -8094,3 +8094,10 @@ Auto-updated by the job scraper workflow each time new jobs are written to Googl
   https://jobwebkenya.com/jobs/lead-security-engineer-m-kopa-solar/
 - **Change Management Analyst** at NCBA Group (Kenya) [JobWebKenya]  
   https://jobwebkenya.com/jobs/change-management-analyst-ncba-group/
+
+## 2026-12-18 07:35 UTC — 2 new job(s)
+
+- **Trainer - Agriculture Engineering** at Bungoma National Polytechnic (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/trainer-agriculture-engineering-bungoma-national-polytechnic
+- **ICT Department - Intern** at Nakuru Training Institute (NTI) (Kenya) [MyJobMag]  
+  https://www.myjobmag.co.ke/job/ict-department-intern-nakuru-training-institute-nti
